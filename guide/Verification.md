@@ -52,4 +52,12 @@ The [subspace search](../verification/compare.py) is a separate finite calculati
 
 ## Lean
 
-The conditional theorem compiled in Lean 4.35.0. Its axiom report lists only `propext`, `Classical.choice` and `Quot.sound`. See [the reproduction procedure](Replay.md) for the separate comparison of the linked challenge declarations.
+The conditional theorem `Joint979.under_RH` compiled with Lean 4.35.0 on Windows and Linux. Both axiom reports list only `propext`, `Classical.choice` and `Quot.sound`. The conditional theorem has no input for a conjectural mixed moment. [MixedFinal](../proof/MixedFinal.lean) proves the implication from the arithmetic limit, and [MertensLimit](../proof/Identity979/MertensLimit.lean) supplies the proof of that limit.
+
+In a fresh Linux directory the pinned project processor compiled all 145 sources from the ZIP. The two-thread run began with the counting definitions, specification and reference export. It reached the linking step after 2,551 seconds and completed the link against the compact RH implementation after about 2,588 seconds. These are local measurements through linking. They exclude subsequent export and kernel checks.
+
+The [replay guide](Replay.md) distinguishes the RH interface used for compilation from the linked implementation. The site's reference template contains three placeholders for comparison. The candidate imports none of them.
+
+## Challenge status
+
+Source compilation and linking are complete. Independent replay of the full declaration export is pending. This is a local report. Only the [challenge](https://www.riemannzeta.fun/challenges/simple-or-double) issues an official verdict.
