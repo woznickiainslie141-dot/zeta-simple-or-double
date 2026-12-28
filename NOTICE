@@ -1,0 +1,17 @@
+A joint test for simple and double zeros of the Riemann zeta function
+
+Paper, extensions and formalization by Cheng Huang
+Copyright 2026 Cheng Huang
+
+Upstream formal work
+
+Kristian Muri Knausgård, 25 December 2026
+STVA217, K=30, simple-or-double
+https://github.com/josusanmartin/riemann/blob/b1a98d615a8cc9d7a3e9da20b4d31ad3701d141b/submissions/knausgard-rh-wave2-stva217-k30-s33-simple-or-double/proof/Solution.lean
+
+The upstream file identifies its license as Apache-2.0. The license text is
+included in LICENSE-APACHE-2.0.txt. The formal development reuses the analytic
+framework and parts of the rational evaluation. Adaptations include modular
+compilation, two derivative orders, a joint projection with a fixed rational
+fit, a different window basis, new certificate tables and their checks.
+The upstream author has not been asked to endorse this extension.

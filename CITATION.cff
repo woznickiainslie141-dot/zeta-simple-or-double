@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and the version of the formal proof that you used."
+title: "A joint test for simple and double zeros of the Riemann zeta function"
+type: software
+authors:
+  - given-names: Cheng
+    family-names: Huang
+repository-code: "https://github.com/woznickiainslie141-dot/zeta-simple-or-double"
+license: Apache-2.0
+keywords:
+  - Riemann zeta function
+  - multiplicity of zeros
+  - mixed moments
+  - Lean
+preferred-citation:
+  type: unpublished
+  title: "A joint test for simple and double zeros of the Riemann zeta function"
+  authors:
+    - given-names: Cheng
+      family-names: Huang
+  year: 2026
+  url: "https://github.com/woznickiainslie141-dot/zeta-simple-or-double/blob/main/paper/JointTest.pdf"

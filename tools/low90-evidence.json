@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "author": "Kristian Muri Knausgård",
+  "license": "Apache-2.0",
+  "upstream": "https://github.com/josusanmartin/riemann/blob/b1a98d615a8cc9d7a3e9da20b4d31ad3701d141b/submissions/knausgard-rh-wave2-stva217-k30-s33-simple-or-double/proof/Solution.lean",
+  "upstream_git_blob": "5cbe8c75da4a7ed97f6a6e8caff5ad2a4562d092",
+  "upstream_sha256": "a2259d80d16f57e9421d28ac52aee9ca31d7199edecd4e70c2b2ecfae65217b4",
+  "input_mode": "five-modules",
+  "modules": [
+    {
+      "name": "Low90.First",
+      "sha256_lf": "6c9e1c83b388587b57d01ef7777d6d5335518e94c07b33cc6335d7ce4f384a4a",
+      "bytes_lf": 972593,
+      "runs": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "Low90.Second",
+      "sha256_lf": "d67166214752c2022da8dc37984acb73ad6413313223ba90ad3582383e40b466",
+      "bytes_lf": 580,
+      "runs": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "Low90.Third",
+      "sha256_lf": "1046f1da93258073e93a4b8f31872e9775905bc46aeee440dd6adf131306f4c7",
+      "bytes_lf": 550,
+      "runs": [
+        21,
+        22
+      ]
+    },
+    {
+      "name": "Low90.Fourth",
+      "sha256_lf": "014b57eee97e2dff30e7bd5ba0248105cdb01c9c2f5d6d7528b82a1797596300",
+      "bytes_lf": 559,
+      "runs": [
+        23
+      ]
+    },
+    {
+      "name": "Low90.Core",
+      "sha256_lf": "a7704cbdd3448ff2e89c9746735e02132ab9c3f13c864683e5307a2ef7d86891",
+      "bytes_lf": 560,
+      "runs": [
+        24
+      ]
+    }
+  ],
+  "packet": {
+    "byte_count": 5775552,
+    "fnv1a32": 2967090922,
+    "sha256": "33b1363962068f81f1a3a99a5df9b7407589a65e72f3fefeb08ffd073a16f36f",
+    "wrapper_sha256": "746dbe0c7326991e846aa68083a80c2564aceca8963008cd933c22b0157d7e38",
+    "string_literals": 15,
+    "base93_characters": 960016,
+    "packed_bytes_including_padding": 780013
+  },
+  "parts": [
+    {
+      "chapter": 15,
+      "filename": "part15.lean",
+      "module": "Low90.First",
+      "bytes": 628189,
+      "sha256": "7c1bc1c95190600de86f47728a2ab9c05f92f3b320e7b0195ab13fd7ea1b5e18",
+      "fnv1a32": 49396388,
+      "checked_board_run": true,
+      "public_bytes": 628189,
+      "public_sha256": "7c1bc1c95190600de86f47728a2ab9c05f92f3b320e7b0195ab13fd7ea1b5e18",
+      "public_scope": "whole chapter",
+      "transport_calls": []
+    },
+    {
+      "chapter": 16,
+      "filename": "part16.lean",
+      "module": "Low90.First",
+      "bytes": 718032,
+      "sha256": "bcbf71e7899dda1ebcbcadbdcf1a831a7d0fb46535759d4b8c019fc0f39cc6d1",
+      "fnv1a32": 2294919060,
+      "checked_board_run": true,
+      "public_bytes": 718032,
+      "public_sha256": "bcbf71e7899dda1ebcbcadbdcf1a831a7d0fb46535759d4b8c019fc0f39cc6d1",
+      "public_scope": "whole chapter",
+      "transport_calls": []
+    },
+    {
+      "chapter": 17,
+      "filename": "part17.lean",
+      "module": "Low90.First",
+      "bytes": 486724,
+      "sha256": "ec0418d1522fc8413fb504c3af4ba726065ae4733bcd40d2efe332e14cc187d9",
+      "fnv1a32": 287009825,
+      "checked_board_run": true,
+      "public_bytes": 486724,
+      "public_sha256": "ec0418d1522fc8413fb504c3af4ba726065ae4733bcd40d2efe332e14cc187d9",
+      "public_scope": "whole chapter",
+      "transport_calls": []
+    },
+    {
+      "chapter": 18,
+      "filename": "part18.lean",
+      "module": "Low90.Second",
+      "bytes": 718793,
+      "sha256": "353bf34c6bbcc066068ec8c6fe9decd4361b1a1d2c860548157d4bc3871e4aed",
+      "fnv1a32": 3945122747,
+      "checked_board_run": true,
+      "public_bytes": 718793,
+      "public_sha256": "353bf34c6bbcc066068ec8c6fe9decd4361b1a1d2c860548157d4bc3871e4aed",
+      "public_scope": "whole chapter",
+      "transport_calls": []
+    },
+    {
+      "chapter": 19,
+      "filename": "part19.lean",
+      "module": "Low90.Second",
+      "bytes": 542250,
+      "sha256": "1d719df569368c5ad59004eb5a100826bf3a9a496551b77e75dd597659937b39",
+      "fnv1a32": 191769499,
+      "checked_board_run": true,
+      "public_bytes": 542250,
+      "public_sha256": "1d719df569368c5ad59004eb5a100826bf3a9a496551b77e75dd597659937b39",
+      "public_scope": "whole chapter",
+      "transport_calls": []
+    },
+    {
+      "chapter": 20,
+      "filename": "part20.lean",
+      "module": "Low90.Second",
+      "bytes": 82517,
+      "sha256": "5c0affd4622275fb812e6fc7df56a35c2f30f11f5edb7a790c924081b0cb32db",
+      "fnv1a32": 3126324707,
+      "checked_board_run": true,
+      "public_bytes": 82517,
+      "public_sha256": "5c0affd4622275fb812e6fc7df56a35c2f30f11f5edb7a790c924081b0cb32db",
+      "public_scope": "whole chapter",
+      "transport_calls": []
+    },
+    {
+      "chapter": 21,
+      "filename": "part21.lean",
+      "module": "Low90.Third",
+      "bytes": 701690,
+      "sha256": "fafc20a3f0f2d52fa253422575fbff687911053114d3481530472bd950aabd04",
+      "fnv1a32": 3544366165,
+      "checked_board_run": true,
+      "public_bytes": 701645,
+      "public_sha256": "ba98c39105b8b857c3ce0f03f299b9b74c7d86b2eaf2ffa3ebea5db17724b7bf",
+      "public_scope": "whole chapter",
+      "transport_calls": [
+        {
+          "line": 7540,
+          "command": "#gt_transport"
+        },
+        {
+          "line": 7557,
+          "command": "#gt_transport"
+        },
+        {
+          "line": 8822,
+          "command": "#gt_transport"
+        },
+        {
+          "line": 8833,
+          "command": "#gt_transport"
+        },
+        {
+          "line": 8840,
+          "command": "#gt_transport"
+        },
+        {
+          "line": 8842,
+          "command": "#gt_transport"
+        },
+        {
+          "line": 8844,
+          "command": "#gt_transport"
+        }
+      ],
+      "changed_line": 7155,
+      "added_modules": [
+        "Low90.First",
+        "Low90.Second"
+      ]
+    },
+    {
+      "chapter": 22,
+      "filename": "part22.lean",
+      "module": "Low90.Third",
+      "bytes": 671947,
+      "sha256": "810517a5e3acae85e109d2e665631519f28e444938ba58dd40d6c0e70f7b5ac4",
+      "fnv1a32": 698900967,
+      "checked_board_run": true,
+      "public_bytes": 671902,
+      "public_sha256": "cafc9da17fd2398512b7b957ec57d902eff967ded8b9ab3f49edb158f3b96fa6",
+      "public_scope": "whole chapter",
+      "transport_calls": [
+        {
+          "line": 8416,
+          "command": "#mk_transport"
+        },
+        {
+          "line": 11468,
+          "command": "#mk_transport"
+        }
+      ],
+      "changed_line": 6227,
+      "added_modules": [
+        "Low90.First",
+        "Low90.Second"
+      ]
+    },
+    {
+      "chapter": 23,
+      "filename": "part23.lean",
+      "module": "Low90.Fourth",
+      "bytes": 637525,
+      "sha256": "433c81977e07cad942a2fc6dffb022e1bc5b0cc3b833e64d600952533f48c7a3",
+      "fnv1a32": 2340788991,
+      "checked_board_run": true,
+      "public_bytes": 637459,
+      "public_sha256": "950569793a51195c5f7a1326028d31261fe42d2b608578282ba32eddb884d7e3",
+      "public_scope": "whole chapter",
+      "transport_calls": [
+        {
+          "line": 8995,
+          "command": "#mk_transport"
+        },
+        {
+          "line": 8996,
+          "command": "#mk_transport"
+        }
+      ],
+      "changed_line": 9095,
+      "added_modules": [
+        "Low90.First",
+        "Low90.Second",
+        "Low90.Third"
+      ]
+    },
+    {
+      "chapter": 24,
+      "filename": "part24.lean",
+      "module": "Low90.Core",
+      "bytes": 587846,
+      "sha256": "2c5f36e9bf134357030f639408748e83780220af22da980d347ac5ac69daadb0",
+      "fnv1a32": 1998098682,
+      "checked_board_run": true,
+      "public_bytes": 587846,
+      "public_sha256": "2c5f36e9bf134357030f639408748e83780220af22da980d347ac5ac69daadb0",
+      "public_scope": "through Programme",
+      "transport_calls": [
+        {
+          "line": 28,
+          "command": "#wpd_transport"
+        }
+      ]
+    }
+  ],
+  "transport_diff_sha256": "1b989b8376078035bb7e1761b103a35e4ec973e52e2091707f648bb0e01691ac"
+}

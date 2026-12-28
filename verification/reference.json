@@ -1,0 +1,49 @@
+{
+  "track": "simple-or-double",
+  "incumbent": {
+    "id": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
+    "date": "2026-12-27",
+    "exactRational": {
+      "numerator": "977815876833758937729755612986800018300136778720733427228701770362720763053268395093052149677261676289702740367725490654650976503632639725689117143602117159583068970842177528964332720982805686160686",
+      "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "leanRevision": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "nanoda": {
+    "version": "0.4.32",
+    "revision": "0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929",
+    "url": "https://github.com/josusanmartin/riemann/releases/download/nanoda-worker-0.4.32-1/nanoda_bin-linux-x86_64",
+    "linuxX64Sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+  },
+  "challengeRepository": "https://github.com/josusanmartin/riemann",
+  "challengeCommit": "995423b49b3dea304f5521df01cafdd94151cbca",
+  "runtime": {
+    "release": "compact-runtime-build-435-03",
+    "parts": [
+      "a8e86a24c279182b8ff1ffe6e0680cf665ef8298df23f0e2709757f2cfcb1086",
+      "0c08c626c8c1dbdd6cfac55eb85fa3216a574afb1c00fe86cf9dc177fd603fac",
+      "2bd5116679ab387ec6bdf53eaa26765853e5b18f34043aaab1cab631a204eafa"
+    ],
+    "zeta": {
+      "release": "compact-zeta-build-435-01",
+      "sha256": "762c64a22b084ef00a150b3b7145b153dff320e762eb5a378fc0ba9a8cf5e4fe"
+    }
+  },
+  "sourceHashes": {
+    "boat/compact/CompareOnly.lean": "dc19ef9c5f04adc5d07d26b3c0abfbee0c7c3926718250df17ddf2fde62197ce",
+    "boat/compact/project.py": "d9be6bde0df22e5046ef17d16dcc7d21e00f0afe9b8680052f32f554d1ce2e17",
+    "boat/compact/required-targets.txt": "9235dbc4fa10db720545c6abcd12e1044ab8da2425680c96508783edb5fbb0b9",
+    "boat/compact/run-job.sh": "5f22c4bdf0a339d5592a5e27f9c437cdd8645c47f3c68b20154f9bbfce3c7d0e",
+    "boat/compact/check-export.sh": "0d751f367f07bc13e85814ccdc44392e4fa38874069e36a9416c50390c8b3dd6",
+    "challenge/templates/Low.Candidate.lean": "af0ac30312110c8f2e1d8963a3c44f8d3045f458e0edfc6b521a90c7d5f7f9c5",
+    "challenge/templates/Multiplicity.lean": "8e6f3cfb348258f79dc96a17690913ef116c85fa1e1168259476ba3eb7908a18",
+    "challenge/templates/CandidateSpec.lean.tmpl": "b0dd10c21dbd4ed889c6340e78a62310052bea64392ab06f408c70448a518d26",
+    "challenge/compact-runtime.json": "07c1f96348f14ea2d70c62b9c78a5a4484cb0faa93cc08761710b3f164bb8ee9",
+    "boat/compact/nanoda-release.json": "d56d8f00f0828a348690fde0607bee558ff5f8a4160d4c888e62da5e83d13bad",
+    "boat/compact/install-runtime.sh": "434deba54f7ff46f8dfbc6d0aa676ec3d2b7391c5ef112fc8624e2a66a09c309",
+    "boat/compact/time-limits.json": "c0edf0a57e160d405d81488268907cf07571197b3b6adb796bc2e2bb066df60f",
+    "boat/compact/install-toolchain.sh": "8f6bb4807c5e2fd52ead758485b0efa6e717ff0d844c3d1361c0875f2fece5f4",
+    "boat/compact/nanoda.py": "d19b997e43dc747eadc5c965fb7f3fa2d5bed30b9071109282a0dc3c42f1188d",
+    "challenge/templates/Main.lean": "8cf28cef15c64c53621f4156cabcccea0898c5a5e61ab65ba30bc0a1c32cc10e"
+  }
+}

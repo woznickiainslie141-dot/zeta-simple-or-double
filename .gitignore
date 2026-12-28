@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.aux
+*.log
+*.out
+*.toc
+*.ndjson
+*.zip
+.lake/
+.build/
+expanded/
+from-first/

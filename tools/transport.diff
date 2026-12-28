@@ -1,0 +1,27 @@
+--- public/part21.lean
++++ expanded/part21.lean
+@@ -7153,5 +7153,5 @@
+   | some i =>
+     let m := env.header.moduleNames[i.toNat]!
+-    m.getRoot == `BHB || (`Distinct67.WPC).isPrefixOf m || m == `Solution.Candidate
++    m.getRoot == `BHB || (`Distinct67.WPC).isPrefixOf m || (m == `Solution.Candidate || m == `Low90.First || m == `Low90.Second)
+   | none => true
+ def cone (env : Environment) (roots : Array Name) : NameSet := Id.run do
+--- public/part22.lean
++++ expanded/part22.lean
+@@ -6225,5 +6225,5 @@
+   | some i =>
+     let m := env.header.moduleNames[i.toNat]!
+-    m.getRoot == `BHB || m == `Solution.Candidate || (`Distinct67.MarkedGram).isPrefixOf m
++    m.getRoot == `BHB || (m == `Solution.Candidate || m == `Low90.First || m == `Low90.Second) || (`Distinct67.MarkedGram).isPrefixOf m
+   | none => true
+ def cone (env : Environment) (roots : Array Name) : NameSet := Id.run do
+--- public/part23.lean
++++ expanded/part23.lean
+@@ -9093,5 +9093,5 @@
+   | some i =>
+     let m := env.header.moduleNames[i.toNat]!
+-    m == `Solution.Candidate || m.getRoot == `Mk2Dev || m.getRoot == `LowBand || m.getRoot == `PrincipalBand ||
++    (m == `Solution.Candidate || m == `Low90.First || m == `Low90.Second || m == `Low90.Third) || m.getRoot == `Mk2Dev || m.getRoot == `LowBand || m.getRoot == `PrincipalBand ||
+       (`Distinct67.WPD).isPrefixOf m
+   | none => true
