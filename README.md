@@ -16,7 +16,7 @@ $$
 \qquad \kappa=0.97900707233356468061\ldots
 $$
 
-The [exact fraction](verification/score.json) improves the [27 December 2026 comparison score](verification/reference.json) by about **0.11911955 percentage points**. The [public leaderboard](https://www.riemannzeta.fun/challenges/simple-or-double) determines official results. This repository reports a local proof and makes no claim of acceptance.
+The [exact fraction](verification/score.json) exceeds the [29 December 2026 comparison score](verification/reference.json) by about **0.11427362 percentage points**. The [revised proof](guide/Verification.md#gram-matrix-replay) groups 484 exact checks into 28 batches. The [challenge](https://www.riemannzeta.fun/challenges/simple-or-double) admitted this revision for verification on 29 December. Admission does not establish acceptance.
 
 ## Where the gain comes from
 

@@ -111,6 +111,8 @@ $$
 
 ## Lean 结果
 
+[HChecks.lean](../proof/Raw979/HChecks.lean) 把 484 个有序位置分成 28 组。通过自然数的分情况求值，参数相同的矩可以共享计算。引理 `gramC_eq` 证明这种求值方式给出的结果等于原公式。每一组都用 `decide +kernel` 核验，两个方向分别入证。最终得到的 `Gram979.EndpointQ.points_checked` 与前版陈述一致。
+
 [HEndpoint.lean](../proof/Finite979/HEndpoint.lean) 的 `Gram979.Endpoint.gram_formula` 把端点展开成 `Gram979.hGram`。`Gram979.Endpoint.gram_eq` 再调用 `Raw979.HResult`，得到对所有 $i,j\in\operatorname{Fin}(22)$ 成立的
 
 $$

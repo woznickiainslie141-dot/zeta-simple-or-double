@@ -483,49 +483,9 @@
     "bytes": 6264,
     "sha256": "2f86c66af7d27246e529aa37b72f8c1c04d198a6d9fa1588e27e86c2a01ab0a1"
   },
-  "Raw979/HCheck0.lean": {
-    "bytes": 8177,
-    "sha256": "5001ce53cf2033882cb1db2a2c54ca4d77dc9f86ca6052f2a166870692997715"
-  },
-  "Raw979/HCheck12.lean": {
-    "bytes": 8449,
-    "sha256": "fa4f373009f514bf4f697e691235f144eabd2c4a4643304e453be99a4f317310"
-  },
-  "Raw979/HCheck16.lean": {
-    "bytes": 2281,
-    "sha256": "f205a86e297204b7f9298a13477cb388886f08aca586fc5f4e755db55cf1f2da"
-  },
-  "Raw979/HCheck17.lean": {
-    "bytes": 2281,
-    "sha256": "51f029a2287b368d58bbf6cb0699e745810739d22454818a3d28fd81c7b1a929"
-  },
-  "Raw979/HCheck18.lean": {
-    "bytes": 2281,
-    "sha256": "ef11fbc80c5e240e2db6d2790253b2eaf9784f9276ea6c59cf0236239ed65618"
-  },
-  "Raw979/HCheck19.lean": {
-    "bytes": 2281,
-    "sha256": "5194a7969780115a4556c450079620340f6a6967817c37e7d5c4b0d332aad676"
-  },
-  "Raw979/HCheck20.lean": {
-    "bytes": 2281,
-    "sha256": "ed11eee665ea6993ccced40880d051355981703d1163bd9d2e43ae4527927660"
-  },
-  "Raw979/HCheck21.lean": {
-    "bytes": 2281,
-    "sha256": "c2b535b5b0a782e13649c4440e9080255d25ae74946a0096d07fd598c0da6253"
-  },
-  "Raw979/HCheck4.lean": {
-    "bytes": 8177,
-    "sha256": "dea78863db6afc349962f6f13e80788ec4ef1e0e066bf6b5ea84fad15388cd00"
-  },
-  "Raw979/HCheck8.lean": {
-    "bytes": 8313,
-    "sha256": "4bd1bf987dd48006f7d971756a6a28a66fe5f0e1e4eb4e3d4c3a0e883aa1189c"
-  },
   "Raw979/HChecks.lean": {
-    "bytes": 1029,
-    "sha256": "66ce6d119379b90ac859066888bd496cef9c7f3af2f060bc8db0d7ab4db3a9ba"
+    "bytes": 35266,
+    "sha256": "ad929b37b2846a0af5b9a373737ecebb9748a4dcbbd11d3eb656939fa3ceca71"
   },
   "Raw979/HFast.lean": {
     "bytes": 1438,

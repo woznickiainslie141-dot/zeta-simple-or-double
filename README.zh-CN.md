@@ -65,4 +65,6 @@ python -B verification/compare.py --search
 
 [Gonek 的综述第 6 节](https://people.math.rochester.edu/faculty/gonek/papers/26-Applics%20MVTs.pdf#page=10) 讨论了在黎曼猜想与广义 Lindelöf 假设下超过 95.5% 的结果。这里要同时看清所用假设和计数方式。[Xu 的局部重数检验](https://arxiv.org/pdf/2611.34546v3) 提供了在黎曼猜想下研究单零点和不同零点的工具。它的两个比例对应不同的计数问题。
 
-在[同一赛道的历史记录](https://www.riemannzeta.fun/challenges/simple-or-double)中，2026 年 12 月 20 日的结果约为 97.66684427%，12 月 26 日约为 97.67894449%，12 月 27 日 Knausgård 的结果约为 97.78158768%。本项目复用了[该公开证明](https://github.com/josusanmartin/riemann/blob/b1a98d615a8cc9d7a3e9da20b4d31ad3701d141b/submissions/knausgard-rh-wave2-stva217-k30-s33-simple-or-double/proof/Solution.lean)的解析框架和部分算术实现。与 12 月 27 日的数值比较，22 行候选高约 **0.11911955 个百分点**。网站的正式成绩以其独立重放和公示为准。
+在[同一赛道的历史记录](https://www.riemannzeta.fun/challenges/simple-or-double)中，2026 年 12 月 20 日的结果约为 97.66684427%，12 月 26 日约为 97.67894449%，12 月 27 日 Knausgård 的结果约为 97.78158768%。本项目复用了[该公开证明](https://github.com/josusanmartin/riemann/blob/b1a98d615a8cc9d7a3e9da20b4d31ad3701d141b/submissions/knausgard-rh-wave2-stva217-k30-s33-simple-or-double/proof/Solution.lean)的解析框架和部分算术实现。
+
+12 月 29 日提交时，[Sofia de la Cerda 的对照分数](verification/reference.json)约为 97.78643362%，22 行候选高约 **0.11427362 个百分点**。本版将 484 个有序 Gram 矩阵项分成 28 组核验，保留原有下界。[新版已进入官方验证队列](guide/Verification.md#challenge-status)，正式成绩以网站公示为准。
